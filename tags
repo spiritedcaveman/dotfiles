@@ -677,6 +677,7 @@ view_media	endcord/config.ini	/^view_media = "C-w"$/;"	k	section:keybindings
 vim plugin manager (vim-plug)	README.md	/^### vim plugin manager (vim-plug)$/;"	S	chapter:there is no real suffering at all, than to not know God
 vim_mode	endcord/config.ini	/^vim_mode = True$/;"	k	section:main
 visible	foot/foot.ini	/^toggle-url-visible=Control+Shift+o$/;"	k	section:url-bindings
+visible	foot/foot.ini	/^toggle-url-visible=t$/;"	k	section:url-bindings
 visible	foot/reader.ini	/^toggle-url-visible=Control+Shift+o$/;"	k	section:url-bindings
 vsync	picom/picom.conf	/^vsync = true;$/;"	k
 wintypes	picom/picom.conf	/^wintypes:$/;"	k
